@@ -1,0 +1,58 @@
+h1{
+    color: rgb(187, 231, 11);
+    background-color: crimson;
+}
+
+.header{
+    text-align: center;
+}
+
+.footer{
+    text-align: center;
+}
+
+.section{
+    
+    height: 80%;
+
+    background-color: rgb(39, 164, 39);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+
+}
+
+button{
+    color: greenyellow;
+    background-color: rgb(7, 239, 7);
+    cursor: pointer;
+}
+
+input{
+    padding-bottom: 10px;
+    gap: 10px;
+    height: (100%-20%);
+    padding-top: 10px;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-color: rgb(229, 14, 164);
+    width:300px;
+    height:300px;
+    box-shadow: 3px3px 5px black;
+    border-radius: 30px;
+}
+
